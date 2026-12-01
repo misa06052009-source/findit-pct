@@ -40,13 +40,22 @@
         {
           "key": "Cache-Control",
           "value": "no-cache"
-        } 
+        }
       ]
     }
   ],
   "rewrites": [
-    { "source": "/chunks/:file", "destination": "/:file" },
-    { "source": "/photos/:file", "destination": "/:file" },
-    { "source": "/pwa/:file", "destination": "/:file" }
+    {
+      "source": "/chunks/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/photos/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/pwa/:file",
+      "destination": "/:file"
+    }
   ]
 }

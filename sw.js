@@ -1,6 +1,6 @@
 // Service worker: lets FindIt open as an installed app and show the last loaded page when offline.
 // Data always comes from the network (never served stale); only the app shell and seed photos are cached.
-const CACHE = 'findit-shell-6c5f4ea525';
+const CACHE = 'findit-shell-0ed930241d';
 const SHELL = ['./', './index.html', './app.js', './app.css', './config.js', './manifest.webmanifest', './pwa/icon-192.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
