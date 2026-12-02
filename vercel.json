@@ -46,6 +46,10 @@
   ],
   "rewrites": [
     {
+      "source": "/fn/:name",
+      "destination": "https://ixqqkfixwtsvhmyewquz.supabase.co/functions/v1/:name"
+    },
+    {
       "source": "/chunks/:file",
       "destination": "/:file"
     },

@@ -7,4 +7,6 @@ window.FINDIT_CONFIG = {
   vapidPublicKey: '',
   // Set to true after enabling the Google provider in Supabase Auth (see docs/SETUP.md, mục Google).
   googleSignIn: false,
+  // Edge functions go through this site (vercel.json rewrites /fn/* to Supabase): no cross-site (CORS) setup to get wrong.
+  functionsBase: '/fn',
 };
