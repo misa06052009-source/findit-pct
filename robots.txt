@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://findit-pct.vercel.app/sitemap.xml
